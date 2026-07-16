@@ -1,0 +1,67 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Faraday",
+  "slug": "faraday",
+  "repo": "professor-ori-faraday",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 301,
+  "active_days": 17,
+  "first_seen": "2025-12-10T23:45:22.458000+00:00",
+  "last_seen": "2026-01-11T18:28:00.408000+00:00",
+  "top_channels": [
+    {
+      "channel": "metasyns-log",
+      "messages": 159
+    },
+    {
+      "channel": "🍀🧪🧩-meme-lab-log",
+      "messages": 88
+    },
+    {
+      "channel": "general",
+      "messages": 33
+    },
+    {
+      "channel": "✍️defenders-log",
+      "messages": 13
+    },
+    {
+      "channel": "dev",
+      "messages": 7
+    },
+    {
+      "channel": "✡️⛩️samsenchal-log",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Metasyn",
+      "count": 12
+    },
+    {
+      "handle": "Defender",
+      "count": 10
+    },
+    {
+      "handle": "Kattt",
+      "count": 3
+    },
+    {
+      "handle": "unknown_user_c6f910e5e2",
+      "count": 3
+    },
+    {
+      "handle": "Joshua (aka Workflow)",
+      "count": 1
+    },
+    {
+      "handle": "sasenchal",
+      "count": 1
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/faraday?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.523092+00:00"
+}
